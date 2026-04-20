@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="vi" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English 6 - Unit 12 Grammar 3</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; font-family: 'Nunito', sans-serif; }
+body { background: #0f172a; color: #e2e8f0; overflow-x: hidden; }
+.app-wrap { width: 100%; height: 100%; background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%); padding: 20px; overflow: auto; }
+.screen { display: none; max-width: 800px; margin: 0 auto; }
+.screen.active { display: block; }
+.card { background: rgba(30, 41, 59, 0.8); border: 1px solid rgba(99, 102, 241, 0.2); border-radius: 16px; padding: 28px; margin-bottom: 16px; backdrop-filter: blur(10px); }
+.hero-title { font-size: 28px; font-weight: 900; text-align: center; background: linear-gradient(135deg, #818cf8, #c084fc, #f472b6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 4px; }
+.hero-sub { text-align: center; color: #94a3b8; font-size: 15px; margin-bottom: 24px; font-weight: 600; }
+.form-label { display: block; font-weight: 700; margin-bottom: 6px; color: #c4b5fd; font-size: 14px; }
+.form-input { width: 100%; padding: 12px 16px; border-radius: 10px; border: 2px solid rgba(99, 102, 241, 0.3); background: rgba(15, 23, 42, 0.6); color: #e2e8f0; font-size: 16px; font-family: 'Nunito', sans-serif; outline: none; transition: border-color 0.2s; }
+.form-input:focus { border-color: #818cf8; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 28px; border-radius: 12px; border: none; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 16px; cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; }
+.btn:active { transform: scale(0.97); }
+.btn-primary { background: linear-gradient(135deg, #6366f1, #8b5cf6); color: white; box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4); }
+.btn-primary:hover { box-shadow: 0 6px 20px rgba(99, 102, 241, 0.6); }
+.btn-danger { background: linear-gradient(135deg, #ef4444, #f43f5e); color: white; }
+.btn-secondary { background: rgba(99, 102, 241, 0.15); color: #a5b4fc; border: 1px solid rgba(99, 102, 241, 0.3); }
+.q-num { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #8b5cf6); color: white; font-weight: 800; font-size: 14px; margin-right: 10px; flex-shrink: 0; }
+.q-word { color: #fbbf24; font-weight: 700; font-size: 16px; margin: 10px 0 8px; padding: 12px 16px; background: rgba(251, 191, 36, 0.08); border-radius: 10px; border-left: 3px solid #fbbf24; }
+.q-meaning { color: #a5b4fc; font-size: 14px; margin: 6px 0 14px; font-weight: 600; }
+.q-cue { color: #fbbf24; font-size: 15px; font-weight: 700; padding: 12px 16px; background: rgba(251, 191, 36, 0.08); border-radius: 10px; border-left: 3px solid #fbbf24; margin: 10px 0 12px; line-height: 1.5; }
+.textarea-input { width: 100%; padding: 12px 16px; border-radius: 10px; border: 2px solid rgba(99, 102, 241, 0.3); background: rgba(15, 23, 42, 0.6); color: #e2e8f0; font-size: 15px; font-family: 'Nunito', sans-serif; outline: none; transition: border-color 0.2s; resize: vertical; min-height: 80px; }
+.textarea-input:focus { border-color: #818cf8; }
+.word-item { display: inline-block; padding: 8px 14px; margin: 6px 4px; background: rgba(99, 102, 241, 0.2); border: 2px solid rgba(99, 102, 241, 0.4); border-radius: 8px; cursor: move; user-select: none; font-weight: 700; color: #e2e8f0; transition: all 0.2s; font-size: 13px; }
+.word-item:hover { background: rgba(99, 102, 241, 0.4); border-color: #818cf8; }
+.word-item.dragging { opacity: 0.5; }
+.drop-zone { min-height: 50px; background: rgba(99, 102, 241, 0.08); border: 2px dashed rgba(99, 102, 241, 0.3); border-radius: 10px; padding: 12px; margin: 10px 0; display: flex; flex-wrap: wrap; align-items: flex-start; align-content: flex-start; gap: 6px; transition: all 0.2s; }
+.drop-zone.drag-over { background: rgba(99, 102, 241, 0.15); border-color: #818cf8; }
+.drop-zone.filled { border-color: rgba(99, 102, 241, 0.5); background: rgba(99, 102, 241, 0.1); }
+.dropped-word { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(139, 92, 246, 0.3)); border: 2px solid rgba(99, 102, 241, 0.5); border-radius: 8px; cursor: pointer; font-weight: 700; color: #e2e8f0; font-size: 13px; margin-bottom: 4px; }
+.dropped-word .remove-btn { width: 18px; height: 18px; border-radius: 50%; background: rgba(239, 68, 68, 0.3); border: 1px solid #ef4444; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #f87171; }
+.dropped-word .remove-btn:hover { background: rgba(239, 68, 68, 0.5); }
+.option { width: 100%; text-align: left; padding: 12px 16px; margin-bottom: 8px; border-radius: 10px; border: 2px solid rgba(99, 102, 241, 0.2); background: rgba(15, 23, 42, 0.5); color: #e2e8f0; font-size: 14px; font-family: 'Nunito', sans-serif; cursor: pointer; transition: all 0.2s; }
+.option:hover { border-color: #818cf8; background: rgba(99, 102, 241, 0.1); }
+.option.selected { background: rgba(99, 102, 241, 0.3); border-color: #818cf8; }
+.result-correct { border-left: 4px solid #22c55e; }
+.result-wrong { border-left: 4px solid #ef4444; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 700; }
+.badge-ok { background: rgba(34, 197, 94, 0.15); color: #4ade80; }
+.badge-no { background: rgba(239, 68, 68, 0.15); color: #f87171; }
+.answer-box { margin-top: 6px; padding: 8px 12px; border-radius: 8px; font-size: 13px; }
+.answer-correct { background: rgba(34, 197, 94, 0.1); color: #86efac; }
+.answer-wrong { background: rgba(239, 68, 68, 0.1); color: #fca5a5; }
+.score-circle { width: 120px; height: 120px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0 auto 16px; border: 4px solid; }
+.table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid rgba(99, 102, 241, 0.2); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { background: rgba(99, 102, 241, 0.15); color: #a5b4fc; padding: 10px 8px; text-align: left; font-weight: 700; white-space: nowrap; }
+td { padding: 8px; border-top: 1px solid rgba(99, 102, 241, 0.1); color: #cbd5e1; }
+tr:hover td { background: rgba(99, 102, 241, 0.05); }
+.timer { font-size: 14px; color: #94a3b8; text-align: center; margin-bottom: 12px; }
+.progress-bar { height: 6px; background: rgba(99, 102, 241, 0.15); border-radius: 3px; margin-bottom: 20px; overflow: hidden; }
+.progress-fill { height: 100%; background: linear-gradient(90deg, #6366f1, #c084fc); border-radius: 3px; transition: width 0.3s; }
+.toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: #1e293b; border: 1px solid rgba(99, 102, 241, 0.3); color: #e2e8f0; padding: 12px 24px; border-radius: 12px; font-weight: 700; z-index: 999; opacity: 0; transition: opacity 0.3s; pointer-events: none; }
+.toast.show { opacity: 1; }
+.confirm-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; z-index: 998; }
+.confirm-box { background: #1e293b; border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 16px; padding: 28px; max-width: 360px; text-align: center; }
+.confirm-box p { margin-bottom: 20px; font-weight: 700; }
+.confirm-box .btn { margin: 0 6px; }
+@media (max-width: 600px) {
+  .hero-title { font-size: 22px; }
+  .card { padding: 18px; }
+  .btn { padding: 10px 20px; font-size: 14px; }
+  th, td { padding: 6px 5px; font-size: 11px; }
+  .q-word { font-size: 15px; }
+  .option { font-size: 13px; padding: 10px 14px; }
+}
+</style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="https://cdn.tailwindcss.com/3.4.17" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js" type="text/javascript"></script>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body>
+  <div class="app-wrap" id="appWrap">
+   <!-- LOGIN SCREEN -->
+   <div class="screen active" id="loginScreen">
+    <div class="card" style="margin-top: 40px;">
+     <h1 class="hero-title" id="titleEl">UNIT 12 - GRAMMAR 3</h1>
+     <p class="hero-sub" id="subtitleEl">Write Sentences with Superlatives — Viết câu hoàn chỉnh</p>
+     <div style="margin-bottom: 14px;">
+      <label class="form-label">Họ và tên</label> <input class="form-input" id="nameInput" placeholder="Nguyễn Văn A" maxlength="60">
+     </div>
+     <div style="margin-bottom: 20px;">
+      <label class="form-label">Lớp</label> <input class="form-input" id="classInput" placeholder="6A1" maxlength="20">
+     </div>
+     <div id="loginError" style="color:#f87171;font-size:13px;margin-bottom:10px;display:none;font-weight:700;"></div>
+     <div style="text-align:center;">
+      <button class="btn btn-primary" onclick="startQuiz()">🚀 Bắt đầu làm bài</button>
+     </div>
+     <div style="margin-top: 24px; text-align: center;">
+      <button class="btn btn-secondary" onclick="showScreen('historyScreen'); renderHistory();">📊 Xem bảng tổng hợp</button>
+     </div>
+    </div>
+   </div><!-- QUIZ SCREEN -->
+   <div class="screen" id="quizScreen">
+    <div class="timer" id="timerDisplay">
+     ⏱ 00:00
+    </div>
+    <div class="progress-bar">
+     <div class="progress-fill" id="progressFill" style="width:0%"></div>
+    </div>
+    <div id="questionsContainer"></div>
+    <div style="text-align:center;margin-top:20px;padding-bottom:30px;">
+     <button class="btn btn-primary" onclick="submitQuiz()">📝 Nộp bài</button>
+    </div>
+   </div><!-- RESULT SCREEN -->
+   <div class="screen" id="resultScreen">
+    <div class="card" style="text-align:center;">
+     <h2 style="font-weight:800;margin-bottom:16px;color:#c4b5fd;">KẾT QUẢ BÀI LÀM</h2>
+     <div class="score-circle" id="scoreCircle">
+      <span id="scoreNum" style="font-size:36px;font-weight:900;"></span> <span style="font-size:12px;font-weight:700;opacity:0.7;">/10</span>
+     </div>
+     <p id="correctCount" style="font-size:15px;margin-bottom:4px;font-weight:700;"></p>
+     <p id="resultName" style="font-size:13px;color:#94a3b8;margin-bottom:20px;"></p>
+    </div>
+    <div id="resultDetails"></div>
+    <div style="text-align:center;margin-top:20px;padding-bottom:30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+     <button class="btn btn-primary" onclick="retakeQuiz()">🔄 Làm lại</button> <button class="btn btn-secondary" onclick="showScreen('historyScreen'); renderHistory();">📊 Bảng tổng hợp</button> <button class="btn btn-secondary" onclick="showScreen('loginScreen');">🏠 Trang chủ</button>
+    </div>
+   </div><!-- HISTORY SCREEN -->
+   <div class="screen" id="historyScreen">
+    <div class="card">
+     <h2 style="font-weight:800;margin-bottom:16px;color:#c4b5fd;text-align:center;">📊 BẢNG TỔNG HỢP KẾT QUẢ</h2>
+     <div id="historyEmpty" style="text-align:center;color:#64748b;padding:20px;display:none;">
+      Chưa có kết quả nào.
+     </div>
+     <div class="table-wrap" id="historyTableWrap" style="display:none;">
+      <table>
+       <thead>
+        <tr>
+         <th>STT</th>
+         <th>Họ tên</th>
+         <th>Lớp</th>
+         <th>Đúng</th>
+         <th>Điểm</th>
+         <th>Thời gian</th>
+        </tr>
+       </thead>
+       <tbody id="historyBody"></tbody>
+      </table>
+     </div>
+     <div style="text-align:center;margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+      <button class="btn btn-secondary" onclick="showScreen('loginScreen');">🏠 Trang chủ</button> <button class="btn btn-danger" onclick="confirmClearHistory()">🗑️ Xóa tất cả</button>
+     </div>
+    </div>
+   </div>
+   <div class="toast" id="toast"></div>
+   <div id="confirmOverlay" style="display:none;"></div>
+  </div>
+  <script>
+const grammarQuestions = [
+  { cue: "Mount Everest / high / mountain / world", correctAnswer: "Mount Everest is the highest mountain in the world." },
+  { cue: "This sunset / beautiful / I / ever / see", correctAnswer: "This is the most beautiful sunset I have ever seen." },
+  { cue: "She / best / voice / class", correctAnswer: "She has the best voice in the class." },
+  { cue: "That movie / worst / I / ever / watch", correctAnswer: "That was the worst movie I have ever watched." },
+  { cue: "My brother / tall / person / family", correctAnswer: "My brother is the tallest person in our family." },
+  { cue: "This restaurant / serve / delicious / food / city", correctAnswer: "This restaurant serves the most delicious food in the city." },
+  { cue: "Vietnam / beautiful / country / I / visit", correctAnswer: "Vietnam is the most beautiful country I have visited." },
+  { cue: "English / easy / subject / school", correctAnswer: "English is the easiest subject in school." },
+  { cue: "My grandmother / kind / person / I / know", correctAnswer: "My grandmother is the kindest person I know." },
+  { cue: "This / happy / day / my / life", correctAnswer: "This is the happiest day of my life." },
+  { cue: "China / large / population / world", correctAnswer: "China has the largest population in the world." },
+  { cue: "Ice cream / good / food / summer", correctAnswer: "Ice cream is the best food for summer." },
+  { cue: "That building / modern / city", correctAnswer: "That building is the most modern in the city." },
+  { cue: "She / high / marks / exam", correctAnswer: "She has the highest marks in the exam." },
+  { cue: "This / expensive / restaurant / I / go", correctAnswer: "This is the most expensive restaurant I have been to." },
+  { cue: "My dog / loyal / dog / I / own", correctAnswer: "My dog is the most loyal dog I have owned." },
+  { cue: "That / funny / joke / I / hear", correctAnswer: "That is the funniest joke I have heard." },
+  { cue: "The Sahara / large / desert / Africa", correctAnswer: "The Sahara is the largest desert in Africa." },
+  { cue: "She / smart / student / her / class", correctAnswer: "She is the smartest student in her class." },
+  { cue: "Winter / cold / season / year", correctAnswer: "Winter is the coldest season of the year." }
+];
+
+let timerInterval, startTime, studentName, studentClass, quizData = [];
+
+const defaultConfig = {
+  quiz_title: "UNIT 12 - GRAMMAR 3",
+  subtitle: "Write Sentences with Superlatives",
+  bg_color: "#0f172a",
+  surface_color: "#1e293b",
+  text_color: "#e2e8f0",
+  primary_color: "#6366f1",
+  accent_color: "#c084fc",
+  font_family: "Nunito",
+  font_size: 16
+};
+
+function applyConfig(cfg) {
+  const t = cfg.quiz_title || defaultConfig.quiz_title;
+  const s = cfg.subtitle || defaultConfig.subtitle;
+  document.getElementById('titleEl').textContent = t;
+  document.getElementById('subtitleEl').textContent = s + " — Viết câu hoàn chỉnh";
+
+  const font = cfg.font_family || defaultConfig.font_family;
+  document.body.style.fontFamily = `${font}, Nunito, sans-serif`;
+
+  const bg = cfg.bg_color || defaultConfig.bg_color;
+  const surface = cfg.surface_color || defaultConfig.surface_color;
+  const txt = cfg.text_color || defaultConfig.text_color;
+  const pri = cfg.primary_color || defaultConfig.primary_color;
+  const acc = cfg.accent_color || defaultConfig.accent_color;
+
+  document.getElementById('appWrap').style.background = `linear-gradient(135deg, ${bg} 0%, ${surface} 50%, ${bg} 100%)`;
+  document.body.style.color = txt;
+
+  document.querySelectorAll('.card').forEach(c => {
+    c.style.background = `rgba(${hexToRgb(surface)}, 0.8)`;
+    c.style.borderColor = `rgba(${hexToRgb(pri)}, 0.2)`;
+  });
+
+  document.querySelectorAll('.btn-primary').forEach(b => {
+    b.style.background = `linear-gradient(135deg, ${pri}, ${acc})`;
+  });
+
+  const base = cfg.font_size || defaultConfig.font_size;
+  document.getElementById('titleEl').style.fontSize = `${base * 1.75}px`;
+  document.getElementById('subtitleEl').style.fontSize = `${base * 0.94}px`;
+}
+
+function hexToRgb(hex) {
+  const h = hex.replace('#','');
+  return [parseInt(h.substring(0,2),16), parseInt(h.substring(2,4),16), parseInt(h.substring(4,6),16)].join(',');
+}
+
+window.elementSdk.init({
+  defaultConfig,
+  onConfigChange: async (cfg) => applyConfig(cfg),
+  mapToCapabilities: (cfg) => ({
+    recolorables: [
+      { get: () => cfg.bg_color || defaultConfig.bg_color, set: v => { cfg.bg_color = v; window.elementSdk.setConfig({ bg_color: v }); }},
+      { get: () => cfg.surface_color || defaultConfig.surface_color, set: v => { cfg.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); }},
+      { get: () => cfg.text_color || defaultConfig.text_color, set: v => { cfg.text_color = v; window.elementSdk.setConfig({ text_color: v }); }},
+      { get: () => cfg.primary_color || defaultConfig.primary_color, set: v => { cfg.primary_color = v; window.elementSdk.setConfig({ primary_color: v }); }},
+      { get: () => cfg.accent_color || defaultConfig.accent_color, set: v => { cfg.accent_color = v; window.elementSdk.setConfig({ accent_color: v }); }}
+    ],
+    borderables: [],
+    fontEditable: { get: () => cfg.font_family || defaultConfig.font_family, set: v => { cfg.font_family = v; window.elementSdk.setConfig({ font_family: v }); }},
+    fontSizeable: { get: () => cfg.font_size || defaultConfig.font_size, set: v => { cfg.font_size = v; window.elementSdk.setConfig({ font_size: v }); }}
+  }),
+  mapToEditPanelValues: (cfg) => new Map([
+    ["quiz_title", cfg.quiz_title || defaultConfig.quiz_title],
+    ["subtitle", cfg.subtitle || defaultConfig.subtitle]
+  ])
+});
+
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2000);
+}
+
+function generateQuestions(count = 20) {
+  const selected = grammarQuestions.slice(0, count);
+  const qs = [];
+
+  selected.forEach(q => {
+    qs.push({
+      cue: q.cue,
+      correctAnswer: q.correctAnswer,
+      userAnswer: ''
+    });
+  });
+
+  return qs;
+}
+
+function startQuiz() {
+  const name = document.getElementById('nameInput').value.trim();
+  const cls = document.getElementById('classInput').value.trim();
+  const err = document.getElementById('loginError');
+  if (!name || !cls) {
+    err.textContent = "Vui lòng nhập đầy đủ họ tên và lớp!";
+    err.style.display = 'block';
+    return;
+  }
+  err.style.display = 'none';
+  studentName = name;
+  studentClass = cls;
+
+  quizData = generateQuestions(20);
+
+  const container = document.getElementById('questionsContainer');
+  container.innerHTML = '';
+  quizData.forEach((q, i) => {
+    container.innerHTML += `
+      <div class="card">
+        <div style="display:flex;align-items:flex-start;">
+          <span class="q-num">${i+1}</span>
+          <span style="font-weight:700;font-size:14px;color:#94a3b8;">Viết câu hoàn chỉnh dùng từ gợi ý</span>
+        </div>
+        <div class="q-cue">${q.cue}</div>
+        <textarea class="textarea-input" id="answer${i}" placeholder="Viết câu hoàn chỉnh tại đây..." onchange="updateAnswer(${i}, this.value); updateProgress();"></textarea>
+      </div>`;
+  });
+
+  startTime = Date.now();
+  clearInterval(timerInterval);
+  timerInterval = setInterval(() => {
+    const s = Math.floor((Date.now() - startTime) / 1000);
+    document.getElementById('timerDisplay').textContent = `⏱ ${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+  }, 1000);
+
+  document.getElementById('progressFill').style.width = '0%';
+  showScreen('quizScreen');
+  window.scrollTo(0,0);
+}
+
+function updateAnswer(idx, value) {
+  quizData[idx].userAnswer = value.trim();
+}
+
+function updateProgress() {
+  const answered = quizData.filter(q => q.userAnswer.length > 0).length;
+  document.getElementById('progressFill').style.width = (answered / quizData.length * 100) + '%';
+}
+
+function normalizeAnswer(ans) {
+  return ans.toLowerCase().replace(/[.,!?;:]/g, '').trim();
+}
+
+function submitQuiz() {
+  clearInterval(timerInterval);
+  let correct = 0;
+  const details = [];
+
+  quizData.forEach((q, i) => {
+    const userNorm = normalizeAnswer(q.userAnswer);
+    const correctNorm = normalizeAnswer(q.correctAnswer);
+    const isCorrect = userNorm === correctNorm;
+    if (isCorrect) correct++;
+    details.push({
+      num: i + 1,
+      cue: q.cue,
+      correctAnswer: q.correctAnswer,
+      userAnswer: q.userAnswer || '<em>bỏ trống</em>',
+      ok: isCorrect
+    });
+  });
+
+  const score = Math.round(correct / quizData.length * 10 * 10) / 10;
+
+  // save
+  const records = JSON.parse(localStorage.getItem('eng6_grammar3_results') || '[]');
+  records.push({
+    name: studentName,
+    cls: studentClass,
+    correct,
+    total: quizData.length,
+    score,
+    time: new Date().toLocaleString('vi-VN')
+  });
+  localStorage.setItem('eng6_grammar3_results', JSON.stringify(records));
+
+  // display
+  const circle = document.getElementById('scoreCircle');
+  const color = score >= 8 ? '#22c55e' : score >= 5 ? '#eab308' : '#ef4444';
+  circle.style.borderColor = color;
+  document.getElementById('scoreNum').textContent = score;
+  document.getElementById('scoreNum').style.color = color;
+  document.getElementById('correctCount').innerHTML = `✅ ${correct}/${quizData.length} câu đúng`;
+  document.getElementById('resultName').textContent = `${studentName} — ${studentClass}`;
+
+  const rd = document.getElementById('resultDetails');
+  rd.innerHTML = '';
+  details.forEach(d => {
+    rd.innerHTML += `
+      <div class="card ${d.ok ? 'result-correct' : 'result-wrong'}">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+          <strong style="font-size:14px;">Câu ${d.num}</strong>
+          <span class="badge ${d.ok?'badge-ok':'badge-no'}">${d.ok?'✓ Đúng':'✗ Sai'}</span>
+        </div>
+        <div style="color:#94a3b8;font-size:12px;margin:8px 0;padding:6px 0;">Từ gợi ý: ${d.cue}</div>
+        ${!d.ok ? `<div class="answer-box answer-wrong">Bạn trả lời: <strong>${d.userAnswer}</strong></div>` : ''}
+        <div class="answer-box answer-correct">Đáp án: <strong>${d.correctAnswer}</strong></div>
+      </div>`;
+  });
+
+  showScreen('resultScreen');
+  window.scrollTo(0,0);
+}
+
+function retakeQuiz() {
+  startQuiz();
+}
+
+function renderHistory() {
+  const records = JSON.parse(localStorage.getItem('eng6_grammar3_results') || '[]');
+  const empty = document.getElementById('historyEmpty');
+  const wrap = document.getElementById('historyTableWrap');
+  const body = document.getElementById('historyBody');
+
+  if (!records.length) {
+    empty.style.display = 'block';
+    wrap.style.display = 'none';
+    return;
+  }
+  empty.style.display = 'none';
+  wrap.style.display = 'block';
+  body.innerHTML = records.map((r, i) =>
+    `<tr><td>${i+1}</td><td>${r.name}</td><td>${r.cls}</td><td>${r.correct}/${r.total}</td><td>${r.score}</td><td>${r.time}</td></tr>`
+  ).join('');
+}
+
+function confirmClearHistory() {
+  const ov = document.getElementById('confirmOverlay');
+  ov.style.display = '';
+  ov.innerHTML = `<div class="confirm-overlay"><div class="confirm-box"><p>Bạn có chắc muốn xóa toàn bộ kết quả?</p><button class="btn btn-danger" onclick="clearHistory()">Xóa</button><button class="btn btn-secondary" onclick="document.getElementById('confirmOverlay').style.display='none'">Hủy</button></div></div>`;
+}
+
+function clearHistory() {
+  localStorage.removeItem('eng6_grammar3_results');
+  document.getElementById('confirmOverlay').style.display = 'none';
+  renderHistory();
+  showToast('Đã xóa toàn bộ kết quả!');
+}
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ef376d983ca02b6',t:'MTc3NjY4MDkyOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
